@@ -1,0 +1,31 @@
+App Name: PaprSync
+Version: 1.0.0
+Platform: Android / iOS
+Category: Productivity / AI Tools
+Target Market: Global (Students, Professionals, Writers)
+Price Model: Freemium — Free 10 scans/month; Pro $4.99/month unlimited
+
+Description:
+PaprSync turns any photo of handwritten notes into beautifully formatted,
+organized Markdown files in seconds. Snap a photo — get clean, structured,
+bullet-formatted text ready to paste into Notion, Obsidian, or any notes app.
+
+Key Features:
+- Camera capture or gallery photo import
+- Google ML Kit OCR for handwriting recognition
+- AI formatting engine converts raw text → structured Markdown
+  (headers, bullet lists, numbered lists, checkboxes)
+- One-tap export to: Notion, Obsidian, Apple Notes, Google Keep, plain .md file
+- Batch scan mode: scan multiple pages into a single document
+- History log of all scans with search
+- Dark/Light mode
+- Works 100% offline for OCR (AI formatting uses optional API)
+
+Monetization:
+- Free: 10 scans/month, basic formatting
+- Pro ($4.99/month or $39.99/year): unlimited scans, advanced AI formatting,
+  export integrations, batch mode
+
+Target Audience: Students, knowledge workers, writers, bullet journal enthusiasts
+Competitors: Adobe Scan, Microsoft Lens, Notion OCR
+Unique Value: Not just OCR — it STRUCTURES the content into clean Markdown automatically
